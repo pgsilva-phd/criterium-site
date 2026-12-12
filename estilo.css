@@ -11,6 +11,7 @@
   font-display: swap;
 }
 :root {
+  --azul-claro: #e8ebff;
   --tinta: #0f0f3a;
   --azul: #2d4df2;
   --papel: #faf8f3;
@@ -42,7 +43,7 @@ nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decorat
   justify-content: space-between;
   overflow: hidden;
   padding-inline: var(--margem);
-  background: #e8ebff;
+  background: var(--azul-claro);
 }
 .portfolio-capa h1 {
   padding-block: clamp(1.75rem, 4vw, 3.5rem);
@@ -130,7 +131,7 @@ main > section, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
 .mesa-aberta {
   margin: 0;
   padding: clamp(1.25rem, 3vw, 2.5rem);
-  background: #e8ebff;
+  background: var(--azul-claro);
 }
 .mesa-aberta img {
   display: block;
@@ -149,6 +150,18 @@ main > section, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
 }
 #sobre p { max-width: 70ch; }
 #sobre p + p { margin-top: 1em; }
+.botao-contacto {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: .65rem 1.25rem;
+  border-radius: .2rem;
+  background: var(--azul);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+.botao-contacto:hover { background: var(--tinta); }
+
 #servicos { background: white; }
 h2, h3 { line-height: 1.2; text-wrap: balance; }
 h2 { font-size: clamp(2rem, 5vw, 3.75rem); letter-spacing: -.045em; margin: 0 0 2rem; }
@@ -156,7 +169,7 @@ h3 { font-size: clamp(1.25rem, 2.25vw, 1.85rem); letter-spacing: -.035em; margin
 p { margin: 0; }
 #servicos article { border-top: 1px solid var(--linha); padding-block: clamp(1.8rem, 4vw, 3.5rem); display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: clamp(2rem, 6vw, 6rem); }
 #servicos article p { padding-inline-start: 1rem; border-inline-start: 3px solid var(--azul); }
-#entregas { background: #edf2eb; color: #23392d; }
+#entregas { background: var(--azul-claro); color: var(--tinta); }
 .lista-entregas {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
@@ -170,7 +183,7 @@ p { margin: 0; }
   align-items: flex-start;
   gap: .75rem;
   padding-top: 1rem;
-  border-top: 1px solid #afc0b2;
+  border-top: 1px solid #b6bedc;
 }
 .lista-entregas li > span {
   display: grid;
@@ -178,8 +191,8 @@ p { margin: 0; }
   flex: 0 0 1.6rem;
   height: 1.6rem;
   border-radius: 50%;
-  background: #d3e2d4;
-  color: #30573f;
+  background: #d8dfff;
+  color: var(--tinta);
   font: 700 1rem/1 system-ui, sans-serif;
 }
 .lista-entregas h3 { font-size: 1.14rem; margin-bottom: .45rem; }
