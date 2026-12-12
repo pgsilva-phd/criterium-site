@@ -25,13 +25,22 @@ a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; }
 .skip { position: absolute; left: 1rem; top: -8rem; background: white; padding: .6rem 1rem; z-index: 1; }
 .skip:focus { top: .5rem; }
-.barra { padding: .75rem var(--margem); display: flex; justify-content: space-between; align-items: center; gap: .75rem; border-bottom: 1px solid var(--linha); }
+.barra { padding: .75rem var(--margem); display: flex; justify-content: space-between; align-items: center; gap: .75rem; border-bottom: 1px solid #e6e5e2; }
 .marca-nav, nav { display: flex; align-items: center; gap: .55rem; }
 .marca-nav { color: var(--tinta); text-decoration: none; font-weight: 700; }
 .marca-nav img { width: 2rem; }
 nav { gap: clamp(.85rem, 3vw, 2rem); }
 nav a, .marca-nav { font-size: .9rem; padding-block: .6rem; }
-nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decoration-thickness: 2px; }
+.barra nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #505165;
+  font-size: .875rem;
+  text-decoration: none;
+}
+.barra nav a:hover, .barra nav a:focus-visible { color: var(--azul); }
+.barra nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; }
 @media (max-width: 34rem) {
   .barra { flex-direction: column; align-items: flex-start; gap: 0; }
   nav { flex-wrap: wrap; column-gap: 1rem; row-gap: 0; }
