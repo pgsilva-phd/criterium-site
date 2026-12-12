@@ -34,8 +34,7 @@ nav a, .marca-nav { font-size: .9rem; padding-block: .6rem; }
 .abertura { padding-block: clamp(4rem, 11vw, 10rem) clamp(3rem, 7vw, 6rem); }
 h1 { margin: 0; line-height: 1; }
 h1 img { display: block; width: min(100%, 55rem); }
-.atalho { display: inline-flex; align-items: center; gap: 1.5rem; margin-top: 2.4rem; padding: .6rem 0; font-weight: 700; }
-.atalho span { font-size: 1.4rem; }
+.atalho { display: inline-block; margin-top: 2.4rem; padding: .6rem 0; font-weight: 700; }
 main > section, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
 #servicos { background: white; }
 h2, h3 { line-height: 1.2; text-wrap: balance; }
