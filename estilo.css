@@ -107,6 +107,7 @@ nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decorat
   background: var(--azul);
 }
 .rodape-portfolio a { margin-top: 0; }
+.marca-rodape img { display: block; width: clamp(9rem, 15vw, 11rem); height: auto; }
 @media (max-width: 52rem) {
   .projetos { grid-template-columns: minmax(0, 1fr); }
 }
