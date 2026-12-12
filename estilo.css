@@ -35,12 +35,13 @@ nav a, .marca-nav { font-size: .9rem; padding-block: .6rem; }
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
-  color: #505165;
+  color: var(--azul);
+  font-weight: 700;
   font-size: .875rem;
   text-decoration: none;
 }
 .barra nav a:hover, .barra nav a:focus-visible { color: var(--azul); }
-.barra nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; }
+.barra nav a[aria-current="page"] { background: var(--azul-claro); border-radius: .2rem; box-shadow: 0 0 0 .22rem var(--azul-claro); }
 @media (max-width: 34rem) {
   .barra { flex-direction: column; align-items: flex-start; gap: 0; }
   nav { flex-wrap: wrap; column-gap: 1rem; row-gap: 0; }
