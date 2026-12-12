@@ -96,22 +96,19 @@ nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decorat
 }
 .projeto dt { font-weight: 700; }
 .projeto dd { margin: 0; }
-.projeto-relatorio {
-  grid-column: 1 / -1;
-  background: var(--tinta);
-  color: white;
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 1.5rem clamp(2rem, 6vw, 6rem);
+.projeto p + a { display: inline-block; margin-top: .75rem; }
+.rodape-portfolio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem 1.5rem;
+  padding-block: 1.1rem;
+  background: var(--azul);
 }
-.projeto-relatorio .tipo-servico { color: #b8c5ff; }
-.projeto-relatorio dl { padding-top: 0; margin: 0; }
-.projeto-relatorio dl > div { border-color: #565775; }
-.projeto-relatorio a { display: inline-block; margin-top: 1rem; color: white; }
-.projeto-relatorio a:focus-visible { outline-color: white; }
+.rodape-portfolio a { margin-top: 0; }
 @media (max-width: 52rem) {
-  .projetos, .projeto-relatorio { grid-template-columns: minmax(0, 1fr); }
+  .projetos { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 28rem) {
   .projeto dl > div { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
