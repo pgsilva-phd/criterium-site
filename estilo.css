@@ -116,7 +116,7 @@ nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decorat
   .projeto dl > div { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
 }
 .abertura, main > section, footer { padding-inline: var(--margem); }
-.abertura { padding-block: clamp(4rem, 11vw, 10rem) clamp(3rem, 7vw, 6rem); }
+.abertura { background: #fff; padding-block: clamp(4rem, 11vw, 10rem) clamp(3rem, 7vw, 6rem); }
 h1 { margin: 0; line-height: 1; }
 h1 img { display: block; width: min(100%, 55rem); }
 .atalho { display: inline-block; margin-top: 2.4rem; padding: .6rem 0; font-weight: 700; }
