@@ -30,6 +30,20 @@ a:hover { text-decoration-thickness: 2px; }
 .marca-nav img { width: 2rem; }
 nav { gap: clamp(.85rem, 3vw, 2rem); }
 nav a, .marca-nav { font-size: .9rem; padding-block: .6rem; }
+nav a[aria-current="page"] { color: var(--tinta); font-weight: 700; text-decoration-thickness: 2px; }
+@media (max-width: 34rem) {
+  .barra { flex-direction: column; align-items: flex-start; gap: 0; }
+  nav { flex-wrap: wrap; column-gap: 1rem; row-gap: 0; }
+}
+.portfolio { padding: clamp(2.5rem, 7vw, 6rem) var(--margem); }
+.portfolio h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); letter-spacing: -.045em; margin-bottom: clamp(2rem, 5vw, 4rem); }
+.portfolio article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1rem 5%; border-top: 1px solid var(--linha); padding-block: clamp(1.75rem, 4vw, 3rem); }
+.portfolio h2 { font-size: clamp(1.35rem, 2.4vw, 1.9rem); margin: 0; }
+.portfolio article p { max-width: 64ch; }
+.portfolio article a { display: inline-block; margin-top: .75rem; }
+@media (max-width: 46rem) {
+  .portfolio article { grid-template-columns: minmax(0, 1fr); }
+}
 .abertura, main > section, footer { padding-inline: var(--margem); }
 .abertura { padding-block: clamp(4rem, 11vw, 10rem) clamp(3rem, 7vw, 6rem); }
 h1 { margin: 0; line-height: 1; }

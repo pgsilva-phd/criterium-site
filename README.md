@@ -8,10 +8,12 @@ Edite os serviços e as entregas em `index.html`, na secção com o identificado
 
 ## Publicação
 
+Os trabalhos apresentados em «Serviços realizados» editam-se em `servicos-realizados.html`. Cada elemento `<article>` contém o nome do projeto e a descrição do trabalho.
+
 O GitHub Pages publica a raiz da ramificação `main`. Para atualizar o site depois de rever as alterações, abra o terminal nesta pasta e execute:
 
 ```powershell
-git add -- index.html estilo.css assets README.md
+git add -- index.html servicos-realizados.html estilo.css assets README.md
 git commit -m "Atualizar site da Criterium"
 git push origin main
 ```
