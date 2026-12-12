@@ -151,16 +151,21 @@ main > section, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
 #sobre p { max-width: 70ch; }
 #sobre p + p { margin-top: 1em; }
 .botao-contacto {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
   margin-top: 1.25rem;
-  padding: .65rem 1.25rem;
-  border-radius: .2rem;
+  padding: .75rem 1.75rem;
+  border-radius: .4rem;
   background: var(--azul);
   color: white;
   font-weight: 700;
+  line-height: 1.4;
   text-decoration: none;
 }
-.botao-contacto:hover { background: var(--tinta); }
+.botao-contacto:hover { text-decoration: underline; }
+.botao-contacto:focus-visible { outline-color: var(--tinta); }
 
 #servicos { background: white; }
 h2, h3 { line-height: 1.2; text-wrap: balance; }
