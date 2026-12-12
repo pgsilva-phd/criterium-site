@@ -51,6 +51,24 @@
       </div>
     </section>
   </main>
-  <footer id="contactos"><h2>Contactos</h2><p>Patricia Silva · Consultora responsável</p><a href="#inicio">Voltar ao início</a></footer>
+  <footer id="contactos">
+    <div class="contactos-grelha">
+      <div>
+        <h2 id="tit-contactos">Contactos</h2>
+        <p>Patricia Silva · Consultora responsável</p>
+      </div>
+      <form class="mensagem" action="https://formspree.io/f/mdezerjb" method="post" aria-labelledby="tit-mensagem">
+        <h3 id="tit-mensagem">Enviar uma mensagem</h3>
+        <fieldset>
+          <label for="contacto-email">Email para resposta</label>
+          <input id="contacto-email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="contacto-mensagem">Mensagem</label>
+          <textarea id="contacto-mensagem" name="message" rows="5" required maxlength="5000"></textarea>
+          <button type="submit">Enviar mensagem</button>
+        </fieldset>
+      </form>
+    </div>
+    <a href="#inicio">Voltar ao início</a>
+  </footer>
 </body>
 </html>

@@ -51,7 +51,24 @@ footer { background: var(--tinta); color: white; }
 footer h2 { margin-bottom: 1rem; }
 footer a { display: inline-block; margin-top: 2rem; color: white; }
 footer a:focus-visible { outline-color: white; }
+.contactos-grelha { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: clamp(2rem, 6vw, 6rem); }
+.mensagem { max-width: 40rem; }
+.mensagem h3 { margin-bottom: 1.25rem; }
+.mensagem fieldset { display: grid; gap: .45rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+.mensagem label { font-weight: 700; }
+.mensagem input, .mensagem textarea {
+  width: 100%; padding: .7rem .85rem; margin-bottom: .8rem;
+  border: 1px solid var(--linha); border-radius: .2rem;
+  color: var(--tinta); background: white; font: inherit;
+}
+.mensagem textarea { resize: vertical; }
+.mensagem button {
+  justify-self: start; padding: .7rem 1.2rem; border: 0; border-radius: .2rem;
+  background: var(--azul); color: white; font: inherit; font-weight: 700; cursor: pointer;
+}
+.mensagem :focus-visible { outline-color: white; }
 @media (max-width: 46rem) {
+  .contactos-grelha { grid-template-columns: minmax(0, 1fr); }
   #servicos article, .dupla { grid-template-columns: minmax(0, 1fr); }
   #servicos article { gap: 1rem; }
 }
