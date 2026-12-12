@@ -4,7 +4,7 @@ Site institucional estático em português de Portugal. Abra `index.html` num na
 
 ## Edição
 
-Edite os serviços e as entregas em `index.html`, na secção com o identificador `servicos`. Os serviços complementares encontram-se imediatamente a seguir. A identificação profissional e os contactos ficam no rodapé, com o identificador `contactos`. Guarde o ficheiro em UTF-8. Os estilos estão em `estilo.css` e as assinaturas vetoriais e fontes em `assets/`.
+Em `index.html`, edite os serviços em `servicos`, as possíveis entregas em `entregas` e os resumos dos projetos em `servicos-realizados`. O formulário encontra-se no rodapé, em `contactos`. Guarde o ficheiro em UTF-8. Os estilos estão em `estilo.css` e as assinaturas vetoriais e fontes em `assets/`.
 
 ## Publicação
 
