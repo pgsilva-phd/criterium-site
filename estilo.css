@@ -36,7 +36,33 @@ h1 { margin: 0; line-height: 1; }
 h1 img { display: block; width: min(100%, 55rem); }
 .atalho { display: inline-block; margin-top: 2.4rem; padding: .6rem 0; font-weight: 700; }
 main > section, footer { padding-block: clamp(2.5rem, 6vw, 5rem); }
-#sobre { border-top: 1px solid var(--linha); }
+#sobre {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  border-top: 1px solid var(--linha);
+}
+.mesa-aberta {
+  margin: 0;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background: #e8ebff;
+}
+.mesa-aberta img {
+  display: block;
+  width: 75%;
+  height: auto;
+  margin: .5rem auto 1.5rem;
+}
+.mesa-aberta figcaption {
+  padding-top: .75rem;
+  border-top: 1px solid #b6bedc;
+  font-size: .875rem;
+}
+@media (max-width: 46rem) {
+  #sobre { grid-template-columns: minmax(0, 1fr); }
+  .mesa-aberta img { width: min(60%, 13rem); }
+}
 #sobre p { max-width: 70ch; }
 #sobre p + p { margin-top: 1em; }
 #servicos { background: white; }
